@@ -15,6 +15,8 @@ RUN pnpm build
 
 # Production stage
 FROM node:24.23.0-alpine AS runner
+
+RUN apk upgrade --no-cache
 WORKDIR /app
 
 # pnpm 활성화
