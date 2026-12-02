@@ -1,5 +1,5 @@
 # Build stage
-FROM node:20-alpine AS builder
+FROM node:24.23.0-alpine AS builder
 WORKDIR /app
 
 # pnpm 활성화
@@ -14,7 +14,7 @@ COPY . .
 RUN pnpm build
 
 # Production stage
-FROM node:20-alpine AS runner
+FROM node:24.23.0-alpine AS runner
 WORKDIR /app
 
 # pnpm 활성화
