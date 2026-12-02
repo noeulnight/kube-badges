@@ -23,6 +23,7 @@
     "tsc-watch": "^7.2.0",
     "typescript": "^5.9.3"
   },
+  "packageManager": "pnpm@10.27.0",
   "pnpm": {
     "overrides": {
       "express>proxy-addr": "2.0.8"
