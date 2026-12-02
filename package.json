@@ -22,5 +22,10 @@
     "@types/node": "^25.1.0",
     "tsc-watch": "^7.2.0",
     "typescript": "^5.9.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "express>proxy-addr": "2.0.8"
+    }
   }
 }
